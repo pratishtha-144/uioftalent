@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalentBridge | AI Skill Gap Analysis (3D Dark Mode)</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">
+            <i data-lucide="layout-grid" style="color: #818CF8;"></i>
+            <span>TalentBridge</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="#" class="sidebar-item active">
+                <i data-lucide="layout-dashboard"></i>
+                <span>Dashboard</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <i data-lucide="user"></i>
+                <span>My Skills</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <i data-lucide="zap"></i>
+                <span>Gap Analysis</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <i data-lucide="cpu"></i>
+                <span>AI Tutor</span>
+            </a>
+            <a href="#" class="sidebar-item">
+                <i data-lucide="navigation"></i>
+                <span>Navigator</span>
+            </a>
+        </nav>
+    </aside>
+
+    <div class="main-wrapper">
+        <!-- Top Navigation -->
+        <header class="top-nav">
+            <div class="nav-center">
+                <a href="#" class="nav-link active">Dashboard</a>
+                <a href="#" class="nav-link">My Skills</a>
+                <a href="#" class="nav-link">Skill Gap Analysis</a>
+                <a href="#" class="nav-link">AI Tutor</a>
+                <a href="#" class="nav-link">Navigator</a>
+                <a href="#" class="nav-link">Career Insights</a>
+            </div>
+            
+            <div class="user-profile">
+                <i data-lucide="bell" size="20" style="color: var(--text-muted); cursor: pointer;"></i>
+                <div class="profile-avatar"></div>
+                <i data-lucide="chevron-down" size="16" style="color: var(--text-muted); cursor: pointer;"></i>
+            </div>
+        </header>
+
+        <main class="container">
+            <!-- Hero -->
+            <section class="hero">
+                <div class="welcome-msg">
+                    <h1>👋 Welcome back, Pratishtha</h1>
+                    <p>Your current skill readiness for <strong>Software Roles</strong>: 42%</p>
+                </div>
+                
+                <div class="readiness-box">
+                    <div class="progress-info">
+                        <span>Readiness Score</span>
+                        <span>42%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 42%;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dashboard Grid -->
+            <div class="dashboard-grid">
+                
+                <!-- SCI Card -->
+                <article class="card sci-card">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 32px;">
+                        <div>
+                            <h2 style="font-size: 1.25rem; font-weight: 700;">Skill Confidence Index</h2>
+                        </div>
+                        <button id="btn-view-details-sci" class="btn btn-outline" style="padding: 6px 12px; font-size: 0.75rem;">View Details</button>
+                    </div>
+
+                    <div class="sci-content">
+                        <div class="sci-gauge-box">
+                            <svg class="gauge-svg" viewBox="0 0 100 60">
+                                <defs>
+                                    <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#2DD4BF;stop-opacity:1" />
+                                        <stop offset="50%" style="stop-color:#818CF8;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#A855F7;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <path class="gauge-bg" d="M 10 50 A 40 40 0 0 1 90 50" />
+                                <path class="gauge-progress" d="M 10 50 A 40 40 0 0 1 90 50" />
+                            </svg>
+                            <div class="gauge-val">
+                                <span class="gauge-num">76</span>
+                                <span class="gauge-label">Score</span>
+                            </div>
+                        </div>
+
+                        <div class="sci-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Assessment</span>
+                                <span class="stat-val">40%</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Freshness</span>
+                                <span class="stat-val">25%</span>
+                            </div>
+                            <div class="stat-row" style="border: none;">
+                                <span class="stat-label">Scenario</span>
+                                <span class="stat-val">35%</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Features Container -->
+                <div class="features-container">
+                    <div class="card feature-card">
+                        <img src="ai_tutor.png" alt="AI Tutor" class="feature-img">
+                        <h3>AI Tutor</h3>
+                        <p>Get personalized learning recommendations</p>
+                        <button id="btn-start-learning" class="btn btn-primary" style="width: 100%; border-radius: 8px;">Start Learning ></button>
+                    </div>
+                    <div class="card feature-card">
+                        <img src="roadmap_path.png" alt="Roadmap" class="feature-img">
+                        <h3>Roadmap</h3>
+                        <p>Follow a step-by-step learning roadmap</p>
+                        <button id="btn-view-roadmap" class="btn btn-primary" style="width: 100%; border-radius: 8px; background: var(--secondary-gradient);">View Paths ></button>
+                    </div>
+                    <div class="card feature-card">
+                        <img src="career_rocket.png" alt="Career Path" class="feature-img">
+                        <h3>Career Path</h3>
+                        <p>Plan and visualize your career progress</p>
+                        <button id="btn-explore-career" class="btn btn-primary" style="width: 100%; border-radius: 8px; background: var(--secondary-gradient);">Explore Paths ></button>
+                    </div>
+                    <div class="card feature-card">
+                        <img src="jobs_search.png" alt="Find Jobs" class="feature-img">
+                        <h3>Find Your Next Job</h3>
+                        <p>Discover job opportunities matching your skills</p>
+                        <button id="btn-browse-jobs" class="btn btn-primary" style="width: 100%; border-radius: 8px; background: var(--secondary-gradient);">Browse Jobs ></button>
+                    </div>
+                </div>
+
+                <!-- Skill Gap Analysis -->
+                <article class="card wide-card" style="margin-top: 24px;">
+                    <div class="gap-info">
+                        <img src="gap_target.png" alt="Target" class="gap-3d-img">
+                        <div>
+                            <h2 style="font-size: 1.125rem; font-weight: 700;">Skill Gap Analysis</h2>
+                            <p style="font-size: 0.875rem; color: var(--text-muted);">Identify and address missing key skills</p>
+                            <div class="skills-list">
+                                <div class="tag tag-priority">Data Structures</div>
+                                <div class="tag tag-priority">Algorithm Design</div>
+                                <div class="tag">System Architecture</div>
+                            </div>
+                        </div>
+                    </div>
+                    <button id="btn-run-analysis" class="btn btn-primary" style="background: var(--primary-gradient);">Run Analysis ></button>
+                </article>
+
+                <!-- Skill Freshness -->
+                <article class="card wide-card" style="margin-top: 24px; flex-direction: column; align-items: flex-start;">
+                    <div style="display: flex; justify-content: space-between; width: 100%; margin-bottom: 24px;">
+                        <h2 style="font-size: 1.125rem; font-weight: 700;">Skill Freshness & Decay</h2>
+                        <button id="btn-view-insights" class="btn btn-outline" style="padding: 4px 12px; font-size: 0.75rem;">View Insights</button>
+                    </div>
+                    
+                    <div style="display: flex; justify-content: space-between; width: 100%; align-items: flex-end;">
+                        <div class="freshness-grid">
+                            <div class="freshness-col">
+                                <span class="freshness-label">12+ Months (Low Retention)</span>
+                                <div class="freshness-bar"><div class="freshness-fill f-low" style="width: 70%;"></div></div>
+                            </div>
+                            <div class="freshness-col">
+                                <span class="freshness-label">6-12 Months (Medium Retention)</span>
+                                <div class="freshness-bar"><div class="freshness-fill f-med" style="width: 45%;"></div></div>
+                            </div>
+                            <div class="freshness-col">
+                                <span class="freshness-label">0-6 Months (High Retention)</span>
+                                <div class="freshness-bar"><div class="freshness-fill f-high" style="width: 30%;"></div></div>
+                            </div>
+                        </div>
+                        
+                        <div style="text-align: right; color: var(--text-muted); font-size: 0.75rem;">
+                            <p>Skills decay when not practiced regularly.</p>
+                            <a href="#" style="color: var(--primary); font-weight: 600; text-decoration: none;">Take a refresh quiz</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- AI Tutor Chat Drawer -->
+    <div id="ai-tutor-drawer" class="tutor-drawer">
+        <div class="drawer-header">
+            <div style="display: flex; align-items: center; gap: 12px;">
+                <img src="ai_tutor.png" alt="AI Agent" style="width: 32px;">
+                <div>
+                    <h3>AI Learning Tutor</h3>
+                    <span style="font-size: 0.75rem; color: #22C55E;">● Online</span>
+                </div>
+            </div>
+            <button id="close-drawer" class="icon-btn"><i data-lucide="x"></i></button>
+        </div>
+        
+        <div id="chat-messages" class="chat-container">
+            <div class="message ai-msg">
+                👋 Hello Pratishtha! I'm your AI Tutor. I see you're working on Software Roles. How can I help you today?
+            </div>
+        </div>
+        
+        <div class="drawer-footer">
+            <textarea id="chat-input" placeholder="Ask me anything... (e.g., 'How do I start with Data Structures?')"></textarea>
+            <button id="btn-send-chat" class="btn btn-primary">
+                <i data-lucide="send" size="18"></i>
+            </button>
+        </div>
+    </div>
+    <div id="drawer-overlay" class="drawer-overlay"></div>
+
+    <script src="dashboard.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
